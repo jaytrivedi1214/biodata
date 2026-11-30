@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ivory">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Marriage Biodata & Family Portfolio of Jay Sanjaykumar Trivedi — Solution Consultant at UKG, B.Tech CSE (SIT Pune), Mehsana & Pune." />
+  <title>Jay Trivedi | Marriage Biodata &amp; Family Portfolio</title>
+
+  <!-- Fonts: Playfair Display (Editorial Serif) + Plus Jakarta Sans (Clean Modern Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Custom Monogram Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23FAF7F2'/%3E%3Crect x='4' y='4' width='56' height='56' rx='9' fill='none' stroke='%23A67C2E' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23A67C2E' font-family='Georgia,serif' font-weight='700' font-size='25'%3EJT%3C/text%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Optional Privacy Passcode Gate (Controlled via assets/js/data.js) -->
+  <div class="privacy-gate" id="privacyGate" aria-hidden="true">
+    <div class="privacy-card">
+      <p class="invocation">॥ श्री गणेशाय नमः ॥</p>
+      <div class="monogram-badge">JT</div>
+      <h2>Private Family Portfolio</h2>
+      <p class="privacy-sub">Please enter the 4-digit family passcode to view Jay Trivedi&rsquo;s marriage biodata and photo album.</p>
+      <form id="privacyForm" class="privacy-form">
+        <input type="password" id="passcodeInput" maxlength="8" inputmode="numeric" placeholder="••••" required />
+        <button type="submit" class="btn btn-gold">Unlock Portfolio</button>
+      </form>
+      <p class="privacy-error" id="privacyError"></p>
+    </div>
+  </div>
+
+  <!-- Top Scroll Progress -->
+  <div class="scroll-line" id="scrollLine"></div>
+
+  <!-- Header Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-seal">JT</span>
+        <div class="brand-copy">
+          <span class="brand-title">JAY TRIVEDI</span>
+          <span class="brand-sub">MARRIAGE BIODATA PORTFOLIO</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">Personal</a>
+        <a href="#family" class="nav-link">Family</a>
+        <a href="#kundali" class="nav-link">Kundali</a>
+        <a href="#album" class="nav-link">Photo Album</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="shareBtn" title="Share Portfolio Link" aria-label="Share Portfolio Link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
+        </button>
+        <button class="icon-btn" id="themeBtn" title="Switch Ivory / Charcoal Theme" aria-label="Toggle Theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+        <a href="assets/docs/Jay_Trivedi_Biodata.pdf" download="Jay_Trivedi_Biodata.pdf" class="btn btn-outline btn-sm nav-pdf-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          <span>Biodata PDF</span>
+        </a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="invocation">॥ श्री गणेशाय नमः ॥</p>
+          <h1 class="hero-name" id="heroName">Jay Sanjaykumar Trivedi</h1>
+          <p class="hero-subtitle" id="heroSubtitle">Solution Consultant at UKG &middot; B.Tech Computer Science</p>
+
+          <p class="hero-intro" id="heroIntro"></p>
+
+          <div class="hero-pills" id="heroPills">
+            <!-- Populated from data.js -->
+          </div>
+
+          <div class="hero-actions">
+            <a href="#album" class="btn btn-gold">
+              <span>Explore Photo Album</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">Contact Family</a>
+            <a href="assets/docs/Jay_Trivedi_Biodata.pdf" download="Jay_Trivedi_Biodata.pdf" class="btn btn-ghost">
+              Download PDF &darr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Framed Primary Portrait -->
+        <div class="hero-portrait-wrap reveal">
+          <div class="portrait-frame">
+            <span class="corner tl"></span>
+            <span class="corner tr"></span>
+            <span class="corner bl"></span>
+            <span class="corner br"></span>
+            <div class="portrait-inner">
+              <img src="assets/photos/photo1.jpg" alt="Jay Trivedi Portrait" id="heroPortraitImg" />
+            </div>
+            <div class="portrait-caption">
+              <span class="mono">PUNE &middot; MEHSANA</span>
+              <span>Gotra: Kashyap</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERSONAL & LIFESTYLE DETAILS -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 &middot; Personal Overview</span>
+          <h2 class="section-title">Personal &amp; Career Background</h2>
+          <p class="section-desc">A complete summary of personal attributes, educational foundation, professional role, and everyday interests.</p>
+        </div>
+
+        <div class="overview-grid">
+          <!-- Specification Card -->
+          <div class="card reveal">
+            <div class="card-head">
+              <h3>Personal Particulars</h3>
+              <span class="badge-gold">Verified Biodata</span>
+            </div>
+            <div class="spec-grid" id="personalSpecs">
+              <!-- Populated from data.js -->
+            </div>
+          </div>
+
+          <!-- Education, Career & Hobbies Card -->
+          <div class="stack-col reveal">
+            <div class="card">
+              <div class="card-head">
+                <h3>Education &amp; Profession</h3>
+              </div>
+              <div class="bio-blocks" id="careerBlocks">
+                <!-- Populated from data.js -->
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <h3>Hobbies &amp; Lifestyle</h3>
+              </div>
+              <p class="lifestyle-note" id="lifestyleNote"></p>
+              <div class="hobby-tags" id="hobbyTags">
+                <!-- Populated from data.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAMILY BACKGROUND -->
+    <section class="section section-tinted" id="family">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 &middot; Heritage &amp; Roots</span>
+          <h2 class="section-title">Family Background</h2>
+          <p class="section-desc" id="familyIntro"></p>
+        </div>
+
+        <div class="family-grid" id="familyGrid">
+          <!-- Populated from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- KUNDALI & ASTROLOGICAL DETAILS -->
+    <section class="section" id="kundali">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 &middot; Astrological Profile</span>
+          <h2 class="section-title">Kundali &amp; Birth Details</h2>
+          <p class="section-desc">Birth particulars and traditional North Indian Lagna Kundali overview for horoscope matching.</p>
+        </div>
+
+        <div class="kundali-grid">
+          <!-- Interactive North Indian Diamond Kundali Chart -->
+          <div class="card kundali-chart-card reveal">
+            <div class="card-head">
+              <h3>Lagna Kundali Chart</h3>
+              <span class="mono small-tag">NORTH INDIAN STYLE</span>
+            </div>
+            <div class="kundali-svg-wrap" id="kundaliChartWrap">
+              <!-- Rendered cleanly via JS -->
+            </div>
+            <p class="kundali-footnote" id="kundaliNote"></p>
+          </div>
+
+          <!-- Horoscope Particulars -->
+          <div class="card reveal">
+            <div class="card-head">
+              <h3>Astrological Particulars</h3>
+              <span class="badge-gold">Gotra: Kashyap</span>
+            </div>
+            <div class="spec-grid" id="kundaliSpecs">
+              <!-- Populated from data.js -->
+            </div>
+            <div class="kundali-actions" id="kundaliActions">
+              <a href="assets/docs/Jay_Trivedi_Biodata.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                View Full Biodata PDF &nearr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHOTO ALBUM (SLIDESHOW + RESPONSIVE GRID + LIGHTBOX) -->
+    <section class="section section-tinted" id="album">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">04 &middot; Photographs</span>
+            <h2 class="section-title">Photo Album</h2>
+          </div>
+
+          <div class="album-controls">
+            <div class="filter-pills" id="albumFilters">
+              <button class="pill-btn active" data-filter="all">All Photos</button>
+              <button class="pill-btn" data-filter="traditional">Traditional</button>
+              <button class="pill-btn" data-filter="lifestyle">Casual &amp; Lifestyle</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Interactive Slideshow -->
+        <div class="slideshow-shell card reveal" aria-label="Featured Photo Slideshow">
+          <div class="slideshow-stage">
+            <button class="slide-arrow prev" id="slidePrev" aria-label="Previous Photo">&#10094;</button>
+            <div class="slide-frame" id="slideFrame">
+              <img src="assets/photos/photo1.jpg" alt="Featured Photo" id="slideImg" />
+            </div>
+            <button class="slide-arrow next" id="slideNext" aria-label="Next Photo">&#10095;</button>
+
+            <div class="slide-overlay-bar">
+              <div>
+                <span class="slide-counter mono" id="slideCounter">01 / 05</span>
+                <p class="slide-caption" id="slideCaption">Traditional Attire &middot; Festive Celebration</p>
+              </div>
+              <div class="slide-btns">
+                <button class="slide-ctrl-btn mono" id="slidePlayBtn" title="Pause or Resume Auto-Slideshow">PAUSE</button>
+                <button class="slide-ctrl-btn mono" id="slideZoomBtn" title="View Fullscreen">EXPAND</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Thumbnail Strip -->
+          <div class="thumb-strip" id="thumbStrip">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Photo Grid -->
+        <div class="album-grid-head reveal">
+          <h3>Gallery Grid</h3>
+          <span class="mono small-tag">Click any photo to view full size</span>
+        </div>
+        <div class="photo-grid" id="photoGrid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & FAMILY CONNECT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 &middot; Get In Touch</span>
+          <h2 class="section-title">Contact &amp; Family Connect</h2>
+          <p class="section-desc">Families and elders are warmly welcome to reach out directly via phone, WhatsApp, or email.</p>
+        </div>
+
+        <div class="contact-grid" id="contactGrid">
+          <!-- Populated dynamically from data.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-seal">JT</span>
+        <div>
+          <p class="footer-name">Jay Sanjaykumar Trivedi</p>
+          <p class="footer-meta">Mehsana, Gujarat &middot; Pune, Maharashtra</p>
+        </div>
+      </div>
+      <div class="footer-right">
+        <button class="text-link" id="footerShareBtn">Share Link</button>
+        <a href="assets/docs/Jay_Trivedi_Biodata.pdf" download="Jay_Trivedi_Biodata.pdf" class="text-link">Download Biodata</a>
+        <a href="#top" class="text-link">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FULLSCREEN LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lb-close" id="lbClose" aria-label="Close Fullscreen">&times;</button>
+    <button class="lb-nav prev" id="lbPrev" aria-label="Previous Photo">&#10094;</button>
+    <div class="lb-content">
+      <img src="" alt="" id="lbImg" />
+      <p class="lb-caption" id="lbCaption"></p>
+    </div>
+    <button class="lb-nav next" id="lbNext" aria-label="Next Photo">&#10095;</button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
